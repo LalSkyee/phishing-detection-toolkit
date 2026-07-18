@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+data/model.pkl
+data/campaigns/
+.DS_Store
